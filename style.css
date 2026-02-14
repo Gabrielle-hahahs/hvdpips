@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4f1ec;
+  color: #2f2f2f;
+  overflow-x: hidden;
+}
+
+/* Cinematic intro */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(244, 241, 236, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.7;
+}
+
+/* Button */
+.btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  background: #d8cfc4;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #2f2f2f;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #cbbfb2;
+  transform: translateY(-3px);
+}
+
+/* Polaroid gallery */
+.gallery {
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+.polaroid {
+  background: white;
+  padding: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transform: rotate(-2deg);
+  transition: 0.4s;
+}
+
+.polaroid:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.polaroid img {
+  width: 100%;
+  display: block;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+/* Video section */
+.video-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.video-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+video {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* Fade animation */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.gallery {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f8f6f2;
+}
+
+.gallery h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 20px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertically centers content if overlay is full height */
+  align-items: center;      /* horizontally centers content */
+  text-align: center;       /* centers text inside h1 and p */
+  padding: 20px;
+  max-width: 700px;         /* limits how wide the text can get */
+  margin: 0 auto;           /* centers the overlay block if not full width */
+}
+
+.overlay p {
+  line-height: 1.6;         /* makes paragraph easier to read */
+}
